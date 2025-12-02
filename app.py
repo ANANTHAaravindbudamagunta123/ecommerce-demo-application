@@ -8,8 +8,8 @@ PRODUCTS = [
     {"id": 1, "name": "Neon Cyber Headset", "price": 199.99, "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aGVhZHBob25lc3xlbnwwfHwwfHx8MA%3D%3D", "description": "Immersive sound with neon aesthetics."},
     {"id": 2, "name": "Quantum Mechanical Keyboard", "price": 149.50, "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWVjaGFuaWNhbCUyMGtleWJvYXJkfGVufDB8fDB8fHww", "description": "Tactile feedback from the future."},
     {"id": 3, "name": "Holographic Mouse", "price": 89.00, "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Z2FtaW5nJTIwbW91c2V8ZW58MHx8MHx8fDA%3D", "description": "Precision tracking with holographic display."},
-    {"id": 4, "name": "Void Walker VR Set", "price": 499.99, "image": "https://images.unsplash.com/photo-1622979135225-d2ba269fb1bd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dnIlMjBoZWFkc2V0fGVufDB8fDB8fHww", "description": "Step into the void."},
-    {"id": 5, "name": "Flux Capacitor Power Bank", "price": 59.99, "image": "https://images.unsplash.com/photo-1609592424308-644c462f31f9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cG93ZXIlMjBiYW5rfGVufDB8fDB8fHww", "description": "1.21 Gigawatts in your pocket."},
+    {"id": 4, "name": "Void Walker VR Set", "price": 499.99, "image": "https://www.bing.com/images/search?view=detailV2&ccid=hkBmHpuA&id=98423F1C4F23F94A9E0492C5CA009FD660DE5502&thid=OIP.hkBmHpuAecbOVtZ1-EtYyAHaE7&mediaurl=https%3a%2f%2fcdn.thewirecutter.com%2fwp-content%2fmedia%2f2024%2f02%2fvrheadsets-2048px-0633.jpg&exph=1365&expw=2048&q=vr+set&FORM=IRPRST&ck=E6BF7EF1E26E4A7A866C873C8C109D37&selectedIndex=1&itb=0", "description": "Step into the void."},
+    {"id": 5, "name": "Flux Capacitor Power Bank", "price": 59.99, "image": "https://www.bing.com/images/search?view=detailV2&ccid=0T%2feAVZx&id=EDA3215AE564AF600EB097F55487D378FC3F9E5C&thid=OIP.0T_eAVZxBUvWJssTMILxKgHaGm&mediaurl=https%3a%2f%2fm.media-amazon.com%2fimages%2fI%2f51nH7-TCRSL._AC_SL1500_.jpg&exph=1336&expw=1500&q=powerbank&FORM=IRPRST&ck=C1C4CC2033D89D514CC416085867CFD4&selectedIndex=6&itb=0", "description": "1.21 Gigawatts in your pocket."},
     {"id": 6, "name": "Neural Link Smartwatch", "price": 299.00, "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c21hcnQlMjB3YXRjaHxlbnwwfHwwfHx8MA%3D%3D", "description": "Connect your mind to the grid."}
 ]
 
@@ -96,3 +96,4 @@ def order_confirmation():
 
 if __name__ == '__main__':
     app.run(debug=True)
+
