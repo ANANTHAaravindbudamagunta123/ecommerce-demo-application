@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1 style="margin-bottom: 2rem;">Your Cart</h1>
+
+{% if cart %}
+<table class="cart-table">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for item in cart %}
+        <tr>
+            <td>{{ item.name }}</td>
+            <td>${{ item.price }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<div class="cart-summary">
+    <p>Total: <span style="color: var(--secondary-color); font-weight: 700;">${{ "%.2f"|format(total) }}</span></p>
+    <a href="{{ url_for('checkout') }}" class="btn">Proceed to Checkout</a>
+</div>
+{% else %}
+<div style="text-align: center; padding: 4rem;">
+    <h2>Your cart is empty</h2>
+    <p style="margin-bottom: 2rem; opacity: 0.7;">Looks like you haven't added any futuristic gear yet.</p>
+    <a href="{{ url_for('products') }}" class="btn">Browse Products</a>
+</div>
+{% endif %}
+{% endblock %}
